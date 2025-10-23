@@ -1,0 +1,35 @@
+{
+  "name": "vuejs3-tutorial",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hướng dẫn học Vue.js 3 từ cơ bản đến nâng cao",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "-": "^0.0.1",
+    "@tailwindcss/postcss": "^4.1.15",
+    "axios": "^1.6.0",
+    "element-plus": "^2.11.5",
+    "i": "^0.3.7",
+    "pinia": "^2.1.0",
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^8.0.0",
+    "eslint-plugin-vue": "^9.0.0",
+    "postcss": "^8.5.6",
+    "prettier": "^3.0.0",
+    "tailwindcss": "^4.1.15",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7"
+  }
+}
